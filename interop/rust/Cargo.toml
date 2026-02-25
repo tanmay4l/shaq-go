@@ -1,0 +1,7 @@
+[package]
+name = "shaq-interop"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+shaq = { git = "https://github.com/anza-xyz/shaq" }
